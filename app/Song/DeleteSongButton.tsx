@@ -7,6 +7,7 @@ export function DeleteSongButton() {
   const { tools } = useContext<iRockContextType>(iRockContext);
   const [songList, setSongList] = tools.songList;
   const [currentSong, setCurrentSong] = tools.currentSong;
+  const [noteList, setNoteList] = tools.noteList;
 
   const [modalIsOpen, setModalIsOpen] = useState(false);
 
@@ -54,6 +55,13 @@ export function DeleteSongButton() {
                   localStorage.setItem(
                     "songList",
                     JSON.stringify(songListCopy)
+                  );
+                  const noteListCopy = objectCopier(noteList);
+                  delete noteListCopy[currentSong];
+                  setNoteList(noteListCopy);
+                  localStorage.setItem(
+                    "noteList",
+                    JSON.stringify(noteListCopy)
                   );
                   setCurrentSong(null);
                 }

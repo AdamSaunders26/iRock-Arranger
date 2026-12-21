@@ -218,7 +218,7 @@ export default function PianoKey({
                 KS1();
                 break;
               case "last":
-                KS2();
+                KS1();
                 break;
               default:
                 break;

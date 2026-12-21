@@ -30,10 +30,10 @@ export default function Song() {
       <SongHeader currentSongData={currentSongData} />
       {currentSong ? <NotesSection songName={currentSong} /> : null}
       {currentSong
-        ? currSects.map((value, i) => {
+        ? currSects.map((value) => {
             return (
               <Section
-                key={i}
+                key={value}
                 sectionData={songList.songList[currentSong][value]}
                 sectionNumber={Number(value)}
               />

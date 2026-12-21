@@ -11,6 +11,8 @@ export default function SongNameInput({
 }) {
   const { tools } = useContext<iRockContextType>(iRockContext);
   const [songList, setSongList] = tools.songList;
+  const noNameEntered =
+    songName === "Enter song name" || songName.trim() === "";
 
   return (
     <div className="flex justify-between gap-2 ">
@@ -35,13 +37,13 @@ export default function SongNameInput({
       </div>
       <button
         className={
-          songName === "Enter song name"
+          noNameEntered
             ? "bg-neutral-400 mx-auto p-1 rounded-lg shadow-lg"
             : "bg-primary mx-auto p-1 text-white rounded-lg shadow-lg"
         }
-        disabled={songName === "Enter song name"}
+        disabled={noNameEntered}
         onClick={() => {
-          setSongList(saveSongName(songName, songList));
+          setSongList(saveSongName(songName.trim(), songList));
           setSongName("Enter song name");
         }}
       >

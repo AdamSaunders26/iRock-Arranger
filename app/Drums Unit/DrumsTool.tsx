@@ -47,7 +47,8 @@ export default function DrumsTool({
         setMainState((curr) => !curr);
         setState1(false);
         setState2(false);
-        setCurrentNum(0);
+        // Switching a tool off goes back to beat 1, so a number is always selected
+        setCurrentNum(state ? 1 : 0);
       }}
     >
       {icon}

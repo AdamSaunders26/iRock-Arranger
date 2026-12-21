@@ -14,7 +14,7 @@ export default function MenuOverview({ children }: { children: ReactNode }) {
   const [noteList, setNoteList] = tools.noteList;
 
   const toDisplay = Object.keys(Object.values(songList)[0]);
-  const sortedToDisplay = toDisplay.toSorted((a, b) => {
+  const sortedToDisplay = [...toDisplay].sort((a, b) => {
     const nameA = a.toUpperCase();
     const nameB = b.toUpperCase();
     if (nameA < nameB) {
