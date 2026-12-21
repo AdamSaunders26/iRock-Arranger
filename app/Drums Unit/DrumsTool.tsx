@@ -3,6 +3,7 @@ import { LuMusic2 } from "react-icons/lu";
 import { FaPlus } from "react-icons/fa";
 import quaverIcon from "../symbols/U+266B_d.svg";
 import Image from "next/image";
+import type { ReactElement } from "react";
 
 export default function DrumsTool({
   toolType,
@@ -19,7 +20,7 @@ export default function DrumsTool({
   setState2: React.Dispatch<React.SetStateAction<boolean>>;
   setCurrentNum: React.Dispatch<React.SetStateAction<number>>;
 }) {
-  let icon: string | JSX.Element = "";
+  let icon: string | ReactElement = "";
 
   switch (toolType) {
     case "reset":
