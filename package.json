@@ -21,6 +21,7 @@
     "react-to-pdf": "^3.2.2"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
@@ -35,16 +36,9 @@
     "jest-environment-jsdom": "^30.5.2",
     "postcss": "^8.5.35",
     "serwist": "^9.6.0",
-    "tailwindcss": "^3.4.19",
+    "tailwindcss": "^4.3.5",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3",
     "webpack": "^5.114.2"
-  },
-  "browserslist": [
-    "chrome 64",
-    "edge 79",
-    "firefox 67",
-    "opera 51",
-    "safari 12"
-  ]
+  }
 }

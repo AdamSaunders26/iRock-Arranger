@@ -20,8 +20,8 @@ export default function SongNameInput({
         <input
           className={
             songName === "Enter song name"
-              ? "text-neutral-500 rounded-lg p-1 shadow-lg "
-              : "text-black rounded-lg p-1 shadow-lg"
+              ? "bg-white text-neutral-500 rounded-lg p-1 shadow-lg "
+              : "bg-white text-black rounded-lg p-1 shadow-lg"
           }
           id="section"
           value={songName}

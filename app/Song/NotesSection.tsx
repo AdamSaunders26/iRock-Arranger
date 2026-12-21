@@ -30,7 +30,7 @@ export default function NotesSection({ songName }: { songName: string }) {
         </button>
       </div>
       <textarea
-        className="w-full rounded-md p-1 "
+        className="w-full bg-white rounded-md p-1 "
         id="notes"
         rows={largeNotes ? 5 : 2}
         defaultValue={tempNotes}
