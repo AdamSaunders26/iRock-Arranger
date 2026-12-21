@@ -1,4 +1,4 @@
-import { useContext, useEffect, useState } from "react";
+import { useContext, useState } from "react";
 import { iRockContext, iRockContextType, iRockDataType } from "../Context";
 import { saveNotes } from "../utils";
 
@@ -10,17 +10,6 @@ export default function NotesSection({ songName }: { songName: string }) {
   const [tempNotes, setTempNotes] = useState(noteList[songName]);
 
   const [largeNotes, setLargeNotes] = useState(false);
-
-  useEffect(() => {
-    if (currentSong) {
-      console.log(noteList[currentSong]);
-      if (noteList[currentSong]) {
-        setTempNotes(noteList[currentSong]);
-      } else {
-        noteList[currentSong] = "";
-      }
-    }
-  }, []);
 
   return (
     <div className="bg-primary border-4 border-primary rounded-lg shadow-lg flex flex-col w-full  my-2">
@@ -41,7 +30,7 @@ export default function NotesSection({ songName }: { songName: string }) {
         </button>
       </div>
       <textarea
-        className="w-full rounded-md p-1 "
+        className="w-full bg-white rounded-md p-1 "
         id="notes"
         rows={largeNotes ? 5 : 2}
         defaultValue={tempNotes}
